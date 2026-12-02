@@ -1,0 +1,11 @@
+name = input("Carl John Bisnar: ")
+age = input("20: ")
+language = input("Python: ")
+
+print("\n==============================")
+print("        MY PROFILE CARD")
+print("==============================")
+print(f"Name: {name}")
+print(f"Age: {age}")
+print(f"Favorite Programming Language: {language}")
+print("==============================")
